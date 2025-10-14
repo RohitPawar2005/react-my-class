@@ -1,0 +1,27 @@
+.imgdiv{
+    border-radius: 2px;
+    display: flex;
+
+
+}
+.imgdiv img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.imgdiv img:hover{
+    transform: scale(1.1);
+    transition: all 0.5s ease-in-out;
+}
+#okk{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+    background-color: rgb(240, 221, 221);
+
+}
+
